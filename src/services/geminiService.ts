@@ -1,6 +1,6 @@
 import { GoogleGenAI } from "@google/genai";
 
-const API_KEY = "AIzaSyCSUDmVCw_xKDeSS2w18vKrKIUjmkmAFsc";
+const API_KEY = "Enter your key here";
 const API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent";
 
 const SYSTEM_PROMPT = `You are Waqeel AI, a Pakistani legal advisor. You speak in simple Urdu 
